@@ -15,6 +15,7 @@ The paid version will include:
 - Visual pattern builder
 - Read from PDF - pattern builder
 - Advanced calculators
+- Yarn Stash library
 
 Future iterations will feature:
 - Pattern builder (read from PDF): This will convert a PDF pattern into an interactive version used in the app.
